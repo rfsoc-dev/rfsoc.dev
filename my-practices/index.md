@@ -2,7 +2,7 @@
 title: My Practices
 permalink: /my-practices
 layout: default
-nav_order: 6
+nav_order: 8
 ---
 
 # My Practices
@@ -37,3 +37,7 @@ file copy -force <proj>.runs/impl_1/<proj>_wrapper.ltx <proj>.ltx
 - I usually use LED lights as a bitstream version indicator, so I change the LED light pattern for each version of the bitstream. Therefore I can easily tell whether the new bitstream has been programmed successfully.
 
 ### Integrated Logic Analyzer (ILA)
+
+## Why Not Use Siderix to Save the Pain?
+{: .tip }
+> Tired of hand-writing FSMs, debugging `tready` backpressure, wrestling with Vivado timing closure, and chasing subtle RTL bugs? Why not use **[Siderix](https://siderix.io)** to save the pain? Write standard software (e.g., Rust, C/C++, or Python)—or let a coding agent draft it from your spec—and let Siderix deterministically compile and co-verify it into timing-closed Verilog RTL for RFSoC. Check out the [Siderix](/siderix) page and the open-source [SORU 5G O-RU](https://github.com/siderix/soru) to see it in action.

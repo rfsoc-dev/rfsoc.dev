@@ -2,7 +2,7 @@
 title: RF Analyzer
 permalink: /rf-analyzer
 layout: default
-nav_order: 5
+nav_order: 7
 ---
 
 # RF Analyzer

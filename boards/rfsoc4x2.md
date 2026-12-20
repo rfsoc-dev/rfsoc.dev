@@ -24,3 +24,6 @@ set_param board.repoPaths [list "/path/to/board_files"]
 ```
 
 Here the path has the directory `rfsoc4x2`.
+
+## Open-Source Designs
+- [SORU (Siderix O-RU)](https://github.com/siderix/soru): Open-source 5G O-RAN Split 7.2x Radio Unit compiled with [Siderix](https://siderix.io) with prebuilt support for RFSoC 4x2. See the [Siderix](/siderix) page for details.

@@ -2,7 +2,7 @@
 title: IP Cores
 permalink: /ip
 layout: default
-nav_order: 3
+nav_order: 4
 ---
 
 # IP Cores
